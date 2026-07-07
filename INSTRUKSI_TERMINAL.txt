@@ -1,0 +1,27 @@
+CLASSMATE PLANNER - INSTRUKSI MENJALANKAN PROYEK
+
+1. DOWNLOAD DAN INSTALL DI LUAR TERMINAL
+   - Node.js versi LTS: https://nodejs.org/
+   - Expo Go dari Play Store (jika menjalankan lewat HP Android)
+   - Android Studio hanya diperlukan untuk Android Emulator.
+
+2. EKSTRAK FILE ZIP.
+
+3. BUKA TERMINAL DI FOLDER ClassMatePlanner.
+
+4. JALANKAN PERINTAH INI:
+
+   npm install
+   npx expo start
+
+5. SETELAH MUNCUL QR CODE:
+   - Scan menggunakan Expo Go pada HP yang satu Wi-Fi dengan laptop, atau
+   - Tekan tombol "a" untuk Android Emulator, atau
+   - Tekan tombol "w" untuk menjalankan di browser.
+
+6. JIKA TAMPILAN TIDAK BERUBAH ATAU ERROR CACHE:
+
+   npx expo start --clear
+
+Tidak perlu menjalankan npm install untuk library satu per satu.
+Perintah "npm install" sudah mengunduh seluruh dependency yang dibutuhkan sesuai package.json.

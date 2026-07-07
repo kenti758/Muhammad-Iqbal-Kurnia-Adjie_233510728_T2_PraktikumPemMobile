@@ -1,0 +1,35 @@
+DOKUMENTASI SINGKAT PROYEK
+
+Judul:
+ClassMate Planner — Aplikasi Jadwal Kuliah
+
+Konsep:
+Aplikasi mobile untuk membantu mahasiswa mengatur jadwal kuliah sekaligus mengendalikan target akademik mingguan. Konsep utama bukan lagi daftar jadwal statis, tetapi personal academic planner.
+
+Halaman dan fitur:
+1. Beranda
+   - Ringkasan agenda hari ini.
+   - Kelas berikutnya, ruangan, dosen, mode kelas, jumlah SKS, dan target aktif.
+   - Akses cepat ke halaman lainnya.
+
+2. Agenda Mingguan
+   - Pemilihan hari Senin sampai Jumat.
+   - Timeline kelas berisi waktu, mata kuliah, kode, dosen, lokasi, mode, dan jenis sesi.
+   - Tombol Set Pengingat yang dapat diaktifkan/dinonaktifkan sebagai contoh state interaktif.
+
+3. Target Akademik
+   - Daftar tugas kuliah dengan prioritas dan batas waktu.
+   - Filter Semua, Aktif, dan Selesai.
+   - Checkbox tugas mengubah status, jumlah target selesai, dan progress bar otomatis.
+
+4. Kelas Saya
+   - Ringkasan jumlah mata kuliah, sesi per minggu, dan total SKS.
+   - Progress bar pembelajaran per mata kuliah.
+
+Teknologi:
+- React Native
+- Expo SDK 54
+- TypeScript
+- Expo Router
+
+Data disimpan secara lokal di src/data/plannerData.ts.
